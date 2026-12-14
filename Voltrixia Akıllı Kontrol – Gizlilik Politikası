@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltrixia Akıllı Kontrol – Gizlilik Politikası</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0e1016;color:#dfe5ef;max-width:760px;margin:0 auto;padding:20px;line-height:1.6}
+h1,h2{color:#29a0ff} a{color:#ff9800} hr{border:0;border-top:1px solid #2a3040;margin:32px 0}
+</style>
+</head>
+<body>
+<h1>Voltrixia Akıllı Kontrol – Gizlilik Politikası</h1>
+<p>Son güncelleme: 14 Aralık 2026</p>
+
+<h2>Genel</h2>
+<p>Voltrixia Akıllı Kontrol (paket adı: com.voltrixia.akillikontrol), ekran kenarından parlaklık ve medya sesi kontrolü sağlayan bir Android uygulamasıdır. Uygulamada hesap oluşturma, giriş yapma veya kişisel bilgi girme yoktur. Geliştirici sunucusu yoktur; ayarlarınız yalnızca cihazınızda saklanır.</p>
+
+<h2>Mikrofon</h2>
+<p>İsteğe bağlı "gürültüye göre ses" özelliğini açarsanız uygulama, ortamın gürültü seviyesini ölçmek için mikrofonu kısa aralıklarla dinler. Yalnızca anlık ses seviyesi (desibel değeri) hesaplanır. <b>Ses kaydedilmez, saklanmaz, hiçbir yere gönderilmez ve içeriği çözümlenmez.</b> Bu özellik kapalıyken veya izin verilmediğinde mikrofon kullanılmaz. Uygulama diğer uygulamaların sesini analiz edemez.</p>
+
+<h2>Işık sensörü</h2>
+<p>Otomatik parlaklık için cihazın ortam ışığı sensörü okunur. Değerler yalnızca cihazda işlenir.</p>
+
+<h2>İzinler ve kullanımları</h2>
+<ul>
+<li><b>Diğer uygulamaların üzerinde göster (SYSTEM_ALERT_WINDOW):</b> kenar tutamacı ve paneli göstermek için.</li>
+<li><b>Sistem ayarlarını değiştir (WRITE_SETTINGS):</b> ekran parlaklığını ayarlamak için.</li>
+<li><b>Mikrofon (RECORD_AUDIO):</b> yalnızca isteğe bağlı gürültü ölçümü için, yukarıda anlatıldığı gibi.</li>
+<li><b>Bildirimler ve ön plan hizmeti:</b> panelin arka planda çalıştığını göstermek için.</li>
+<li><b>Açılışta başlat (RECEIVE_BOOT_COMPLETED):</b> telefon açıldığında paneli geri getirmek için.</li>
+<li><b>İnternet / ağ durumu:</b> reklam ve satın alma işlemleri için.</li>
+</ul>
+
+<h2>Reklamlar</h2>
+<p>Ücretsiz sürümde uygulamanın kendi ekranlarında Google AdMob banner reklamı gösterilir; kenar panelinde reklam yoktur. AdMob, reklam göstermek ve ölçmek için cihazınızın reklam kimliğini, IP adresini ve benzeri cihaz bilgilerini işleyebilir. Avrupa Ekonomik Alanı ve benzeri bölgelerde Google'ın onay formu (UMP) ile izninizi alırız. Ayrıntılar: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Tam Sürüm satın alındığında reklamlar kaldırılır.</p>
+
+<h2>Satın alma</h2>
+<p>Tam Sürüm satın alımı Google Play Faturalandırma ile yapılır. Ödeme bilgileriniz Google tarafından işlenir; bize iletilmez. Uygulama yalnızca satın alımın var olup olmadığını Google Play'den sorgular.</p>
+
+<h2>Veri paylaşımı ve saklama</h2>
+<p>Geliştirici olarak sizden kişisel veri toplamayız, satmayız ve üçüncü taraflarla paylaşmayız. Veri paylaşımı yalnızca yukarıda belirtilen Google AdMob ve Google Play hizmetleri aracılığıyla gerçekleşir. Uygulama ayarları cihazdadır; uygulamayı kaldırdığınızda silinir.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız için: <a href="mailto:EPOSTA_ADRESINIZ@ORNEK.COM">EPOSTA_ADRESINIZ@ORNEK.COM</a></p>
+
+<hr>
+
+<h1>Voltrixia Smart Control – Privacy Policy</h1>
+<p>Last updated: 14 December 2026</p>
+<p>Voltrixia Smart Control (com.voltrixia.akillikontrol) provides brightness and media-volume control from a screen-edge panel. The app has no accounts and no developer servers; your settings are stored only on your device.</p>
+<p><b>Microphone:</b> if you enable the optional noise-based volume feature, the app briefly samples the microphone to compute a loudness level. <b>No audio is recorded, stored, transmitted or analyzed for content.</b> The microphone is not used when the feature is off or permission is denied.</p>
+<p><b>Light sensor:</b> read on-device for automatic brightness.</p>
+<p><b>Permissions:</b> display over other apps (edge panel), modify system settings (brightness), microphone (optional noise level), notifications/foreground service (keep the panel running), boot completed (restore the panel), internet/network state (ads and purchases).</p>
+<p><b>Ads:</b> the free version shows Google AdMob banner ads on the app's own screens only (never in the edge panel). AdMob may process your advertising ID, IP address and similar device data; where required we ask for consent via Google's UMP form. See <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. The Full Version purchase removes ads.</p>
+<p><b>Purchases:</b> processed by Google Play Billing; payment details are handled by Google and never reach us.</p>
+<p><b>Sharing:</b> we do not collect, sell or share personal data ourselves; data flows only through Google AdMob and Google Play. The app is not directed to children.</p>
+<p>Contact: <a href="mailto:EPOSTA_ADRESINIZ@ORNEK.COM">EPOSTA_ADRESINIZ@ORNEK.COM</a></p>
+</body>
+</html>
